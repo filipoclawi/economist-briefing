@@ -5,7 +5,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 manifest=json.loads((ROOT/'editions.json').read_text())
-assert manifest['latest']=='2026-11-13'
+assert manifest['latest'] >= '2026-11-13'
 expected={
  '2026-11-06': {
  'The quality you should most wish for your children',
@@ -46,8 +46,7 @@ complete=json.loads((ROOT/'editions/2026-11-06/coverage.json').read_text())
 assert sum(c['mode']=='watch' for c in complete['cards'])==2
 assert 'duplicate catch-up promotion reviewed with no new card' in (ROOT/'editions/2026-11-06/index.html').read_text()
 root=BeautifulSoup((ROOT/'index.html').read_text(),'html.parser')
-archive=BeautifulSoup((ROOT/'editions/2026-11-13/index.html').read_text(),'html.parser')
+archive=BeautifulSoup((ROOT/'editions'/manifest['latest']/'index.html').read_text(),'html.parser')
 assert [str(c) for c in root.select('.item-card')]==[str(c) for c in archive.select('.item-card')]
-assert '07 Nov 2026' in root.get_text()
-assert len(manifest['editions'])==18
-print('November 6 regression passed: immutable completed archive, duplicate accounting, retained Saturday source, root mirror and 18 preserved editions')
+assert len({e['end'] for e in manifest['editions'] if e['end'] <= '2026-11-13'}) == 18
+print('November 6 regression passed: immutable completed archive, duplicate accounting, retained Saturday source, root mirror and 18 preserved historical editions')

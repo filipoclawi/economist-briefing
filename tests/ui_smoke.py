@@ -89,7 +89,7 @@ try:
                 assert "min" in text or "Read time not supplied" in text or "Watch time not supplied" in text
                 if title.startswith("The US in Brief"):
                     assert "Related analysis" in text
-                if re.match(r"^(The Insider|Inside Defence|Inside Economics|Inside Geopolitics)\b", title):
+                if re.match(r"^(The Insider|Inside Defence|Inside Economics|Inside Geopolitics|Inside Tech)\b", title):
                     assert "video" in (card.get_attribute("class") or "") and card.get_attribute("data-mode") == "watch"
                     assert "min watch" in text.lower() or "Watch time not supplied" in text
                     assert "Watch briefing" in text
@@ -117,8 +117,10 @@ try:
                 total_archive_cards += count
                 total_archive_videos += videos.count()
             if path == "":
+                page.evaluate("scrollTo(0, 0)")
                 page.screenshot(path=str(ROOT / "test-results-desktop.png"), full_page=True)
             if path == "editions/2026-08-14/":
+                page.evaluate("scrollTo(0, 0)")
                 page.screenshot(path=str(ROOT / "test-results-video-edition.png"), full_page=True)
             page.close()
 

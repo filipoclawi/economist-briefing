@@ -22,9 +22,15 @@ assert cov['status']=='completed' and cov['nonEditorialSources']==0
 assert cov['duplicatePromotions']==0
 assert sum(c['mode']=='watch' for c in cov['cards'])==2
 assert len({c['canonical'] for c in cov['cards']})==9
-for path in ['index.html','editions/2026-11-13/index.html']:
+manifest=json.loads((R/'editions.json').read_text())
+paths=['editions/2026-11-13/index.html']
+if manifest['latest']=='2026-11-13':
+ paths.append('index.html')
+for path in paths:
  s=BeautifulSoup((R/path).read_text(),'html.parser')
- assert 'week to date' not in s.title.get_text()
+ title=s.title
+ assert title and '2026-11-07 – 2026-11-13' in title.get_text()
+ assert 'week to date' not in title.get_text()
  assert 'checked 13 Nov 2026' in s.get_text()
  assert 'HTTP 403' in s.get_text()
  for c in cov['cards']:
