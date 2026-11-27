@@ -8,7 +8,7 @@
   "duplicatePromotions": 0,
   "attentionSources": 1,
   "dataThrough": "2026-11-20T13:05:02+01:00",
-  "checkedAt": "2026-11-23T07:56:27+01:00",
+  "checkedAt": "2026-11-27T22:58:50+01:00",
   "mergePolicy": "Union existing cards with new sources by title and canonical destination; never replace from Inbox alone.",
   "zeroCardReview": "One non-editorial account notice was excluded. All substantive issues have previews.",
   "cards": [
@@ -131,5 +131,6 @@
     }
   ],
   "secondaryPromotionReview": "The Inside Tech repeat promotion confirms the 43-minute recording; the cover newsletter’s Insider promotion does not create another video card. The November 12 episode promotion belongs to an earlier week and does not create a card here.",
-  "linkReview": "Each destination uses the matching newsletter anchor stripped of tracking. Daily round-ups are labelled as related analysis, not exact issue pages."
+  "linkReview": "Each destination uses the matching newsletter anchor stripped of tracking. Daily round-ups are labelled as related analysis, not exact issue pages.",
+  "recheckNote": "An already reviewed non-editorial notice was encountered again; no source or card was counted twice."
 }
