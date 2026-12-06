@@ -1,6 +1,19 @@
 {
-  "latest": "2026-11-27",
+  "latest": "2026-12-04",
   "editions": [
+    {
+      "status": "completed",
+      "reviewedSources": 12,
+      "editorialSources": 9,
+      "nonEditorialSources": 3,
+      "dataThrough": "2026-12-04T13:05:21+01:00",
+      "checkedAt": "2026-12-06T11:06:45+01:00",
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "href": "editions/2026-12-04/",
+      "count": 9,
+      "coverage": "editions/2026-12-04/coverage.json"
+    },
     {
       "status": "completed",
       "reviewedSources": 10,
