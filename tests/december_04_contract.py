@@ -41,7 +41,7 @@ assert {c['title']: c['canonical'].rsplit('/', 1)[-1] for c in cards} == expecte
 assert [c['receivedAt'] for c in cards] == sorted((c['receivedAt'] for c in cards), reverse=True)
 assert {c['title']: c['duration'] for c in cards if c['mode'] == 'watch'} == {
     'Inside Tech: Nick Clegg on big tech’s Trump problem': '37 min watch',
-    'The Insider: An interview with Bill Gates': '45 min watch',
+    'The Insider: An interview with Bill Gates': '68 min watch',  # Recording confirmed by the December 7 newsletter.
 }
 for location in [entry['href']] + ([''] if manifest['latest'] == EDITION else []):
     soup = BeautifulSoup((ROOT / location / 'index.html').read_text(), 'html.parser')

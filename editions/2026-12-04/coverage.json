@@ -58,8 +58,8 @@
       "canonical": "https://www.economist.com/insider/the-insider/an-interview-with-bill-gates",
       "mode": "watch",
       "type": "insider",
-      "duration": "45 min watch",
-      "durationBasis": "45 minutes stated in the episode announcement",
+      "duration": "68 min watch",
+      "durationBasis": "68-minute recording stated in the December 7 newsletter; replaces the 45-minute advance announcement",
       "cta": "Watch briefing"
     },
     {
@@ -130,5 +130,7 @@
   ],
   "zeroCardReview": "Two non-editorial notices and one catch-up promotion added no cards. The catch-up email pointed readers to existing episodes rather than announcing a new one.",
   "secondaryPromotionReview": "The cover newsletter also linked to the Gates interview; the Gates newsletter confirmed the 37-minute Clegg replay, and the Clegg newsletter linked back to the archive’s 2027 panel. No card was added for these repeat references.",
-  "linkReview": "Clean Economist URLs were resolved from matching newsletter anchors. US in Brief CTAs link to related analysis, not the full round-up. Video durations come from the newsletters; article durations are not stated."
+  "linkReview": "Clean Economist URLs were resolved from matching newsletter anchors. US in Brief CTAs link to related analysis, not the full round-up. Video durations come from the newsletters; article durations are not stated.",
+  "durationCheckedAt": "2026-12-11T22:55:58+01:00",
+  "recheckNote": "Two previously reviewed non-editorial notices were rechecked without incrementing source counts. The Bill Gates recording duration was updated to 68 minutes from a later newsletter; no new card was added."
 }
